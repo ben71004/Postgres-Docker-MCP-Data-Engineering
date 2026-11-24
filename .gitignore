@@ -1,0 +1,14 @@
+# Virtual Environment
+.venv/
+.uv/
+__pycache__/
+*.pyc
+
+# Database Dumps (40,000+ rows of raw data)
+*.sql
+
+# IDEs and OS system files
+.vscode/
+.windsurf/
+.DS_Store
+Thumbs.db

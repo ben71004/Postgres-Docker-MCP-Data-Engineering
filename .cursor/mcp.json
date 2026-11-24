@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "docker": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with", "docker-mcp",
+        "--with", "mcp<2",
+        "docker-mcp",
+        "--access-mode=unrestricted"
+      ],
+      "env": { "DOCKER_HOST": "npipe:////./pipe/docker_engine" }
+    },
+    "postgres": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with", "postgres-mcp",
+        "--with", "mcp<2",
+        "postgres-mcp",
+        "postgresql://app:app@localhost:5432/demo"
+      ]
+    }
+  }
+}
