@@ -12,7 +12,7 @@ The system design bridges physical developer workstations with containerized bac
 
 ```mermaid
 graph TD
-    subgraph Host Workstation (Windows)
+    subgraph HOST["Host Workstation (Windows)"]
         IDE[Windsurf / Cursor IDE]
         D_MCP[Docker MCP Server]
         P_MCP[PostgreSQL MCP Server]
